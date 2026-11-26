@@ -1,4 +1,3 @@
-# PHP
 # Repositório: php-projects
 
 # 🇵🇹 Descrição
